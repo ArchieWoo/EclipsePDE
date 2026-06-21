@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="org.eclipse.epp.package.rcp.feature"
+      label="EPP RCP/RAP Feature"
+      version="4.40.0.20260604-0652"
+      provider-name="Eclipse Packaging Project"
+      plugin="org.eclipse.epp.package.rcp">
+
+   <description url="https://github.com/eclipse-packaging">
+      %description
+   </description>
+
+   <copyright>
+      %copyright
+   </copyright>
+
+   <license url="%licenseURL">
+      %license
+   </license>
+
+   <!-- This ensures these features cannot be uninstalled. They are installed with installMode="root" in the product --> 
+   <requires>
+      <import feature="org.eclipse.platform" version="4.0.0" match="compatible"/>
+      <import feature="org.eclipse.jdt" version="3.0.0" match="compatible"/>
+      <import feature="org.eclipse.pde" version="3.0.0" match="compatible"/>
+   </requires>
+
+   <plugin
+         id="org.eclipse.epp.package.rcp"
+         version="4.40.0.20260604-0652"/>
+
+</feature>

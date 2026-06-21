@@ -1,0 +1,117 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.3
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %Bundle-Name
+Bundle-SymbolicName: org.eclipse.rap.tools.intro;singleton:=true
+Bundle-Version: 4.7.0.20260330-0719
+Require-Bundle: org.eclipse.ui.intro,org.eclipse.ui.intro.universal,org.
+ eclipse.ui,org.eclipse.ui.cheatsheets,org.eclipse.pde.core,org.eclipse.
+ core.runtime,org.eclipse.ant.core,org.eclipse.core.resources,org.eclips
+ e.equinox.p2.metadata,org.eclipse.equinox.p2.core,org.eclipse.equinox.p
+ 2.repository
+Eclipse-LazyStart: true
+Bundle-ActivationPolicy: lazy
+Bundle-Localization: plugin
+Bundle-Activator: org.eclipse.rap.tools.intro.internal.IntroPlugin
+Bundle-Vendor: %Bundle-Vendor
+Export-Package: org.eclipse.rap.tools.intro.internal;x-friends:="org.ecl
+ ipse.rap.tools.tests",org.eclipse.rap.tools.intro.internal.commands;x-i
+ nternal:=true,org.eclipse.rap.tools.intro.internal.target;x-friends:="o
+ rg.eclipse.rap.tools.tests"
+Automatic-Module-Name: org.eclipse.rap.tools.intro
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-rap/org.ecl
+ ipse.rap.tools;path="bundles/org.eclipse.rap.tools.intro";commitId=dc23
+ 80490be7f78414d0fb87f2adf713996622fb
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=21))"
+
+Name: plugin.xml
+SHA-256-Digest: KMWRlBbxcOaTIkOVT3WFbt26h05kdXukM6EZ8xeucc0=
+
+Name: org/eclipse/rap/tools/intro/internal/ErrorUtil$1.class
+SHA-256-Digest: 3slcKySNBUCpMVX8Qiy/9I5iDRw9DHElL8UbTFtCSqc=
+
+Name: org/eclipse/rap/tools/intro/internal/target/messages.properties
+SHA-256-Digest: /sDlBbk3HXJVA07z7n99MbInC5usw/UHoBlZT1yVLhE=
+
+Name: org/eclipse/rap/tools/intro/internal/target/TargetProvider.class
+SHA-256-Digest: tN6MWTCIqnyCd6JvjNhd1fbeJyyFVAqDii6wHpd0Lp4=
+
+Name: org/eclipse/rap/tools/intro/internal/target/InstallRAPTargetHandle
+ r$2.class
+SHA-256-Digest: pQllLwEbfhKL6j8Pda6xL0AsmHKUCCZfrl1SN7fjfXM=
+
+Name: org/eclipse/rap/tools/intro/internal/target/InstallTargetDialog.cl
+ ass
+SHA-256-Digest: ir7SyYcoRyTiFEhwEPBKLuTBY79hc1sAv4Rx4V9+Wlg=
+
+Name: org/eclipse/rap/tools/intro/internal/target/IntroMessages.class
+SHA-256-Digest: JXXTYFfTVjN6/D8khKd0jB6nlvIpvs0jiW27Atvy+rM=
+
+Name: intro/graphics/quick_tour.gif
+SHA-256-Digest: hpoYR6OoHrbtHuGhrKo7m5Ws0l4Gp5ks8mSLSLl32go=
+
+Name: org/eclipse/rap/tools/intro/internal/ErrorUtil.class
+SHA-256-Digest: S5W0CPRY4vRRYBXdjx3cejBoip6GTXCggJ3qlOB3Zrc=
+
+Name: plugin.properties
+SHA-256-Digest: w4ZpeJD/unMKme5tgae7mtav2u4edXohyKamIU3U7Zk=
+
+Name: intro/graphics/extract_target.gif
+SHA-256-Digest: We6IVfm9iDzgPNhumuaAIjIjbsA+/kt7ENPRU4Iyfwk=
+
+Name: org/eclipse/rap/tools/intro/internal/target/InstallTargetDialog$1.
+ class
+SHA-256-Digest: YsDjP42ZCsjFZa3LF6F4aRxbyq5tGWbPQ3MWbGaKaYk=
+
+Name: cheatsheets/getting-started.xml
+SHA-256-Digest: q8WbpQu0wLScIqYB38WxBZgG1KeOuI4BxdIxgH9fv9c=
+
+Name: about.html
+SHA-256-Digest: N1TBQr7aCTxHDHEJuemUSsfodDi/BIzPe7FLjINdujQ=
+
+Name: org/eclipse/rap/tools/intro/internal/target/InstallRAPTargetHandle
+ r$1.class
+SHA-256-Digest: Nv5AbDlcoMAX34bjCn0/lTuSbwcFEM2BswcOydSPlKk=
+
+Name: intro/css/overview.css
+SHA-256-Digest: 2yyCl9Z0wPM+roDm5u6u8Tb2wTzcxdv/HKi5bq/lyqc=
+
+Name: org/eclipse/rap/tools/intro/internal/target/InstallRAPTargetAction
+ .class
+SHA-256-Digest: smybombV5uh3Jc22Dyi1QvRN1mrk6+EiKSZuHlK8DIU=
+
+Name: org/eclipse/rap/tools/intro/internal/target/TargetSwitcher.class
+SHA-256-Digest: dYLAa8dw2J90wmmlefXkIYH7+Zm21SRnGYeDP1eAQIE=
+
+Name: intro/graphics/rap.png
+SHA-256-Digest: 2c49HWNzd18h5OLWkfT5iUGbhGbLoaRPNFK8qukBefI=
+
+Name: org/eclipse/rap/tools/intro/internal/target/InstallRAPTargetHandle
+ r.class
+SHA-256-Digest: x9uZIopRWOMihcEOHCSP6EEtoMp1XMJ/u2b7OYTREeQ=
+
+Name: intro/graphics/tu_checkout48.gif
+SHA-256-Digest: PD+TQNKyM90b0HvBc0iJZGEQxR4Xj+Q7l8qSVyDUPhk=
+
+Name: intro/overviewExtensionContent.xml
+SHA-256-Digest: pA377u9MtDYSFYVotSgaOZkTMQ+hXDmRVT7z5kxlAYA=
+
+Name: org/eclipse/rap/tools/intro/internal/commands/LaunchRAPApplication
+ $1.class
+SHA-256-Digest: AT5VRamyTXneBDOJI80PFOfvy7k5xz5rK8ZSQWaDOJU=
+
+Name: META-INF/maven/org.eclipse.rap/org.eclipse.rap.tools.intro/pom.xml
+SHA-256-Digest: hv41hP3NWfmTEyJvqssuWg8/7BHSMJtVO0oMmcCd8Vo=
+
+Name: org/eclipse/rap/tools/intro/internal/IntroPlugin.class
+SHA-256-Digest: MY4XAelixB4jUSa1B+Sq574sgljy79Dg3P4L00A7TvE=
+
+Name: org/eclipse/rap/tools/intro/internal/commands/LaunchRAPApplication
+ .class
+SHA-256-Digest: WlT0EmgszO0vMsIquY97vENWTnYG398W/Zx31pHHwC8=
+
+Name: META-INF/maven/org.eclipse.rap/org.eclipse.rap.tools.intro/pom.pro
+ perties
+SHA-256-Digest: ub31EkIh7kf5nxXKcnUt3kdsNV/539oFQgpnBFfgfFY=
+
